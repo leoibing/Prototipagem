@@ -1,0 +1,8 @@
+{
+    "files.exclude": {
+        "**/*.csproj": true,
+        "**/*.meta": true
+    },
+    "search.useGlobalIgnoreFiles": false,
+    "search.useIgnoreFiles": true
+}
